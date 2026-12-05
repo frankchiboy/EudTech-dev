@@ -106,6 +106,7 @@ const PUBLIC_DIRECTORY_ALLOWLIST = [
   'ai-agent',
   'brand-provenance',
   'cyabra-images',
+  'eudvoice',
   'images/configurator/devices',
   'images/configurator/backgrounds',
   'matter-mail',

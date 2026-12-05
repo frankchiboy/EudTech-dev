@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EudVoice 隱私權政策 | EudVoice Privacy Policy</title>
+<meta name="description" content="EudVoice 隱私權政策 / EudVoice Privacy Policy — Eudaemonia Technology Ltd.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+         line-height: 1.7; max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; margin-top: 2.5rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  nav a { margin-right: 1rem; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .8; }
+</style>
+</head>
+<body>
+
+<nav><a href="#zh">繁體中文</a><a href="#en">English</a></nav>
+
+<!-- ============================ 繁體中文 ============================ -->
+<main id="zh" lang="zh-Hant">
+<h1>EudVoice 隱私權政策</h1>
+<p>生效日期：2026 年 12 月 5 日</p>
+<p>本政策說明優達盟資訊科技有限公司（Eudaemonia Technology Ltd.，以下稱「我們」）在您使用 EudVoice iOS App 及其來電服務時，如何蒐集、使用與保存資料。EudVoice 目前僅在台灣提供，支援台灣（+886）門號。</p>
+
+<h2>1. 我們蒐集的資料與用途</h2>
+<table>
+<tr><th>資料</th><th>來源與內容</th><th>用途</th></tr>
+<tr><td>裝置帳戶</td><td>App 首次啟動時自動建立帳戶，不需要姓名、Email 或密碼。App 產生一組隨機安裝識別碼與裝置密鑰（存在您的 iPhone 鑰匙圈），伺服器只保存其雜湊值，並配發伺服器產生的使用者編號與裝置編號，以及每部裝置專用的通話連線帳號密碼、推播驗證密鑰與即時來電辨識用的查詢憑證（交給 App 使用）。</td><td>識別您的帳戶與裝置、維持登入狀態、建立通話連線。</td></tr>
+<tr><td>Apple 帳號連結（選用）</td><td>您選擇「使用 Apple 繼續」時，我們收到 Apple 簽發的身分權杖，只保存 Apple 使用者識別碼的單向雜湊值。我們不向 Apple 要求您的姓名或 Email。</td><td>換機或重新安裝後找回同一帳戶與門號。</td></tr>
+<tr><td>門號</td><td>您在 App 輸入的門號。驗證方式是由該門號撥打 App 顯示的驗證號碼，我們比對來電號碼以確認您持有該門號。App 提供簡訊驗證時，我們會把一次性驗證碼以簡訊傳送到該門號（經由 Amazon Web Services 的簡訊服務）。在支援的 iOS 版本上，App 也可能請您同意，由 iOS 系統確認該門號屬於這支 iPhone。</td><td>確認門號歸屬、將轉接進來的電話對應到您的帳戶。</td></tr>
+<tr><td>推播權杖</td><td>Apple 配發給此裝置的來電推播（VoIP push）權杖與環境別。</td><td>有來電時讓您的 iPhone 以系統來電畫面響鈴。</td></tr>
+<tr><td>裝置真實性證明（App Attest）</td><td>Apple App Attest 產生的金鑰識別資料、公開金鑰、簽章、計數器與 Apple 簽發的收據，以及 App 的版本與發行類別。</td><td>確認請求來自未經竄改的正版 App 與真實裝置，防止濫用。</td></tr>
+<tr><td>購買資訊</td><td>App Store 簽發的交易資料：產品代碼、交易編號、原始交易編號、App 交易識別碼（Apple 為您的 Apple 帳號在本 App 產生的識別碼）、到期時間、簽發時間、環境、撤銷狀態、該購買綁定的裝置編號，以及用來將交易對應到帳戶的帳戶權杖。我們不會取得您的信用卡或付款資料。</td><td>確認訂閱是否有效、提供訂閱服務。</td></tr>
+<tr><td>通話資訊</td><td>電話轉接到本服務時：來電號碼、被轉接的門號、時間、通話結果（接聽、未接、轉接成功或失敗等）。來電號碼與由來電者自述內容組成的顯示標籤（公司、姓名、來意、要找的對象）會隨來電推播（經 Apple 推播服務）傳到您的 iPhone；最近的來電（最多 8 筆）存在您的 iPhone 上，並會出現在 iPhone「電話」App 的通話紀錄。</td><td>處理與轉接來電、在 App 顯示來電紀錄與未接來電、防止濫用。</td></tr>
+<tr><td>來電語音</td><td>訂閱有效時，AI 會先接聽轉接進來的電話。來電者的語音會經我們的伺服器即時傳送至語音模型以進行對話；模型產生的對話文字會在我們的伺服器上整理成來電者身分、來意與回電方式。我們伺服器的技術診斷紀錄只含時間與數量等技術數據，不含對話文字；由對話整理出的來電者自述資訊則依下一列保存。</td><td>AI 接聽、詢問來電者身分與來意、決定是否轉接給您。</td></tr>
+<tr><td>回電請求</td><td>來電者在通話中自行說明的資訊：稱呼、公司、來電事項、回電方式，以及該通電話的時間與結果。</td><td>在 App 的「回電請求」顯示給您。</td></tr>
+<tr><td>網路位址</td><td>您的裝置連線到本服務時的 IP 位址與請求網址，會記錄在伺服器的存取紀錄中。App 查詢您的門號是否可使用本服務時，該門號會包含在請求網址內；App 查詢本裝置的門號驗證狀態時，裝置的 App Attest 金鑰識別碼也會包含在請求網址內。</td><td>安全防護與問題排查。</td></tr>
+</table>
+
+<h2>2. 裝置權限與選用功能</h2>
+<ul>
+<li><strong>麥克風</strong>：用於您接聽轉接來電時的通話語音，以及下述您主動選用的語音樣本錄製。</li>
+<li><strong>語音辨識</strong>：您接聽來電時，以 iPhone 裝置內建的語音辨識把來電者自述的姓名或單位顯示在同一通話畫面；辨識在裝置上進行，不會把語音送到 Apple 或我們的伺服器做辨識。</li>
+<li><strong>聯絡人</strong>：只有在您選擇把來電者存入聯絡人時才會要求權限；App 在您的裝置上比對是否已有相同聯絡人並寫入，不會把通訊錄上傳給我們。</li>
+<li><strong>即時來電辨識（選用）</strong>：App 內含 iOS「即時來電辨識」延伸功能。在這項功能提供、且您於 iPhone「設定」中開啟後，iOS 會以 Apple 設計的加密查詢方式向我們的伺服器查詢來電號碼的辨識資訊；依該機制的設計，我們的伺服器無法從查詢內容得知查的是哪一個號碼。</li>
+<li><strong>語音保護（選用）</strong>：這項設定的用途，是在支援的通話中以裝置上的模型處理您自己送出的通話語音，降低聲音被仿冒的風險。目前版本尚未啟用這項處理：開啟設定只會在您的裝置上記錄您的選擇，不會有通話語音經模型處理。功能啟用後，處理也只在您的裝置上進行。</li>
+<li><strong>語音樣本（選用）</strong>：經您同意後，App 可錄製最長 60 秒的語音樣本，用於協助改善語音保護功能，並加密存放在您的裝置上。App 內的「匯出」只會在同一裝置上另外產生一份加密封裝檔；App 不會把樣本或封裝檔傳送給我們或任何第三方。</li>
+<li><strong>螢幕錄製延伸功能</strong>：App 內含 iOS 螢幕錄製延伸功能，只有您從 iOS 的螢幕錄製選單主動選用時才會啟動；它只在您的裝置上產生不含聲音的畫面影片，不會上傳。</li>
+</ul>
+
+<h2>3. 通話錄音</h2>
+<p>我們不會把您或來電者的通話語音錄音存檔；語音僅在通話當下即時處理。唯一的錄音功能只在我們自己的測試門號撥入、且由我們人員開啟的 15 分鐘測試時段內才會啟動，用於服務測試。這類錄音包含該通測試電話的雙方語音，保存在我們的伺服器上供測試分析，目前沒有固定的自動刪除期限。</p>
+
+<h2>4. 我們不做的事</h2>
+<ul>
+<li>不販售您的個人資料。</li>
+<li>不用於廣告，也不跨 App 或網站追蹤您。</li>
+<li>不上傳您的通訊錄，也不讀取您的簡訊或其他 App 的內容。</li>
+</ul>
+
+<h2>5. 協助我們提供服務的第三方</h2>
+<table>
+<tr><th>第三方</th><th>處理內容</th></tr>
+<tr><td>Apple</td><td>App Store 訂閱與交易驗證及訂閱狀態通知、來電推播（APNs，推播內容含來電號碼與來電者自述的公司、姓名、來意等顯示標籤）、App Attest、使用 Apple 登入、即時來電辨識、iCloud（App 具有 iCloud 容器權限，刪除帳戶時會清除 App 在您 iCloud 私人資料庫中的資料區）。</td></tr>
+<tr><td>Amazon Web Services（AWS）</td><td>代管我們的伺服器、資料與加密備份（日本東京區域）；在提供簡訊驗證時發送驗證簡訊。</td></tr>
+<tr><td>Microsoft Azure</td><td>代管我們的伺服器、資料與加密備份（East Asia 區域，香港）；並提供 AI 接聽使用的即時語音模型（East US 2 區域，美國），來電語音在通話中即時傳送至該模型處理。依 Microsoft 公開的說明，這類服務的客戶資料不會用來訓練基礎模型，也不會提供給 OpenAI；Microsoft 可能為偵測濫用而對內容進行自動化檢查。</td></tr>
+<tr><td>Global Call Forwarding</td><td>提供本服務接收轉接來電的電話號碼與電信線路；會處理來電號碼與通話訊號。</td></tr>
+<tr><td>您的電信業者</td><td>來電轉接由您在自己的門號上設定，並由您的電信業者執行。我們無法也不會代您變更電信設定。</td></tr>
+</table>
+<p>上述第三方可能在台灣以外的地區處理資料。</p>
+
+<h2>6. 保存期間</h2>
+<ul>
+<li>帳戶資料、門號、推播權杖、裝置證明、來電紀錄與回電請求：在您的帳戶存續期間保存，目前沒有固定的自動刪除期限；您刪除帳戶時依第 7 節處理。</li>
+<li>伺服器的通話事件紀錄（記錄通話事件的時間與線路代號，其中包含您裝置的通話連線帳號名稱；不含來電號碼）與服務執行紀錄：目前沒有固定的自動刪除期限。</li>
+<li>伺服器存取紀錄（含 IP 位址與請求網址）：約保存 14 天後自動刪除。</li>
+<li>登入工作階段：預設 30 天到期，到期後自動失效；您登出時該工作階段立即撤銷。</li>
+<li>門號驗證紀錄：驗證碼 5 分鐘內有效；門號持有證明的有效期為 30 天（撥號驗證）或 24 小時（簡訊或 iOS 系統確認），逾期即失效。失效的紀錄會在您重新驗證、解除門號或刪除帳戶時移除，目前沒有另外的定期自動清除。</li>
+<li>購買交易紀錄：在帳戶存續期間保存，並可能因會計、稅務或爭議處理的需要而繼續保留。</li>
+<li>加密備份：僅用於災難復原。已刪除的資料可能仍留在先前製作的加密備份中。</li>
+</ul>
+
+<h2>7. 您的權利與刪除帳戶</h2>
+<p>依個人資料保護法，您可以請求查詢、閱覽、取得複本、補充或更正、停止蒐集處理利用，以及刪除您的個人資料。</p>
+<ul>
+<li><strong>刪除帳戶</strong>：在 App「我的帳戶」中點選「申請刪除帳戶」，或寫信到下方信箱。申請送出後，該帳戶會立即停用且無法復原；我們會在收到申請後 30 天內刪除您的帳戶、門號、裝置與推播資料、來電紀錄與回電請求。依第 6 節保留的購買交易紀錄、加密備份、伺服器通話事件紀錄、服務執行紀錄與存取紀錄，第 3 節所述的測試錄音，以及僅以雜湊值保存的刪除申請處理紀錄除外。</li>
+<li><strong>取消訂閱</strong>：訂閱由 Apple 管理，請在 iPhone「設定」→ 您的姓名 →「訂閱項目」中取消。刪除帳戶不會自動取消訂閱。</li>
+<li><strong>停止使用</strong>：關閉您門號上的來電轉接後，電話就不會再進入本服務。</li>
+<li><strong>其他請求</strong>：請寫信至 <a href="mailto:quote@eudaemonia.tech">quote@eudaemonia.tech</a>，並註明「EudVoice 個人資料」。</li>
+</ul>
+
+<h2>8. 來電者</h2>
+<p>撥打到已啟用 EudVoice 之門號的來電者，其語音與自述資訊會依本政策處理並提供給該門號的使用者。來電者如需查詢或刪除自己的資料，可透過第 7 節的聯絡方式提出。</p>
+
+<h2>9. 兒童</h2>
+<p>本服務不以未滿 13 歲的兒童為對象，我們不會刻意蒐集兒童的個人資料。</p>
+
+<h2>10. 政策變更</h2>
+<p>本政策如有重大變更，我們會更新本頁與生效日期。</p>
+
+<h2>11. 聯絡我們</h2>
+<p>優達盟資訊科技有限公司（Eudaemonia Technology Ltd.）<br>
+統一編號：93583557<br>
+<a href="mailto:quote@eudaemonia.tech">quote@eudaemonia.tech</a></p>
+</main>
+
+<hr>
+
+<!-- ============================ English ============================ -->
+<main id="en" lang="en">
+<h1>EudVoice Privacy Policy</h1>
+<p>Effective date: 5 December 2026</p>
+<p>This policy explains how Eudaemonia Technology Ltd. ("we") collects, uses and keeps information when you use the EudVoice iOS app and its call service. EudVoice is currently offered only in Taiwan and supports Taiwan (+886) phone numbers.</p>
+
+<h2>1. Information we collect and why</h2>
+<table>
+<tr><th>Information</th><th>What it is and where it comes from</th><th>Why we use it</th></tr>
+<tr><td>Device account</td><td>The app creates an account automatically on first launch. No name, email or password is required. The app generates a random installation identifier and a device secret (kept in your iPhone Keychain); our server stores only hashes of them and assigns a server-generated user ID and device ID, together with a per-device call-connection account and password, a push verification secret and a lookup credential for Live Caller ID (given to the app to use).</td><td>To identify your account and device, keep you signed in and set up call connections.</td></tr>
+<tr><td>Apple account link (optional)</td><td>If you choose "Continue with Apple", we receive an identity token issued by Apple and store only a one-way hash of your Apple user identifier. We do not request your name or email from Apple.</td><td>To recover the same account and number after you change phones or reinstall.</td></tr>
+<tr><td>Phone number</td><td>The number you enter in the app. You verify it by calling the verification number shown in the app from that phone; we compare the caller number to confirm you hold it. Where the app offers verification by text message, we send a one-time code to that number by SMS (through the Amazon Web Services messaging service). On supported iOS versions the app may also ask for your consent to let iOS confirm that the number belongs to this iPhone.</td><td>To confirm ownership and match forwarded calls to your account.</td></tr>
+<tr><td>Push token</td><td>The call (VoIP) push token Apple issues to this device, and its environment.</td><td>To make your iPhone ring with the system call screen when a call arrives.</td></tr>
+<tr><td>Device integrity proof (App Attest)</td><td>Key identifiers, the public key, signatures, a counter and the receipt issued by Apple App Attest, plus the app's version and distribution category.</td><td>To confirm requests come from the genuine, unmodified app on a real device and to prevent abuse.</td></tr>
+<tr><td>Purchase information</td><td>Transaction data signed by the App Store: product ID, transaction ID, original transaction ID, Apple's app transaction ID (an identifier Apple assigns to your Apple Account for this app), expiry time, signing time, environment, revocation status, the device ID the purchase is bound to, and the account token that links the transaction to your account. We never receive your card or payment details.</td><td>To check that your subscription is active and provide the subscribed service.</td></tr>
+<tr><td>Call information</td><td>When a call is forwarded to the service: the caller's number, the forwarded number, the time, and the outcome (answered, missed, transferred, failed, and so on). The caller's number and a display label built from what the caller said (company, name, reason for calling and who they asked for) are delivered to your iPhone with the call push (through Apple's push service); your most recent calls (up to 8) are stored on your iPhone and also appear in the iPhone Phone app's Recents.</td><td>To handle and transfer calls, show call history and missed calls in the app, and prevent abuse.</td></tr>
+<tr><td>Caller audio</td><td>While your subscription is active, an AI answers forwarded calls first. The caller's speech is streamed in real time through our server to a voice model to hold the conversation; text produced by the model is processed on our server to work out who is calling, why, and how to call back. Our server's technical diagnostic log holds timing and counts only, not the conversation text; the caller-stated details worked out from the conversation are kept as described in the next row.</td><td>To answer the call, ask who is calling and why, and decide whether to transfer the call to you.</td></tr>
+<tr><td>Callback requests</td><td>Information the caller chooses to give during the call: name, company, reason for calling and how to call back, plus the time and outcome of that call.</td><td>To show it to you under "Callback requests" in the app.</td></tr>
+<tr><td>Network address</td><td>The IP address your device uses to reach the service and the request URL, which are recorded in our server access logs. When the app checks whether your number can use the service, that number is part of the request URL; when it checks this device's number-verification status, the device's App Attest key identifier is also part of the request URL.</td><td>Security and troubleshooting.</td></tr>
+</table>
+
+<h2>2. Device permissions and optional features</h2>
+<ul>
+<li><strong>Microphone</strong>: for call audio when you answer a transferred call, and for the optional voice sample described below.</li>
+<li><strong>Speech recognition</strong>: when you answer a call, the iPhone's on-device speech recognition shows the name or organisation the caller states on the same call screen. Recognition runs on the device; audio is not sent to Apple or to our servers for recognition.</li>
+<li><strong>Contacts</strong>: requested only when you choose to save a caller to Contacts. The app checks on your device for an existing matching contact and writes the entry; your address book is not uploaded to us.</li>
+<li><strong>Live Caller ID Lookup (optional)</strong>: the app includes an iOS Live Caller ID Lookup extension. Where this feature is offered and after you turn it on in iPhone Settings, iOS asks our server for identification details about incoming numbers using Apple's encrypted lookup method; by the design of that method, our server cannot tell from the query which number was looked up.</li>
+<li><strong>Voice protection (optional)</strong>: this setting is intended to process your own outgoing call audio in supported calls with a model on your device, to reduce the risk of your voice being imitated. In the current version this processing is not yet active: turning the setting on only records your choice on your device, and no call audio is processed by the model. When the feature becomes available, the processing will happen on your device.</li>
+<li><strong>Voice sample (optional)</strong>: with your consent the app can record a voice sample of up to 60 seconds to help improve the voice protection feature, and keeps it encrypted on your device. "Export" in the app only creates a second encrypted package on the same device; the app does not transmit the sample or the package to us or to anyone else.</li>
+<li><strong>Screen recording extension</strong>: the app includes an iOS screen recording extension that starts only when you select it yourself from the iOS screen recording menu. It produces a video of the screen without sound on your device and does not upload it.</li>
+</ul>
+
+<h2>3. Call recording</h2>
+<p>We do not save recordings of your or your callers' audio; audio is processed in real time during the call. The only recording function runs when a call comes from our own test number during a 15-minute test window opened by our staff, and is used for service testing. Such a recording contains both sides of that test call, is kept on our server for test analysis, and currently has no fixed automatic deletion period.</p>
+
+<h2>4. What we do not do</h2>
+<ul>
+<li>We do not sell your personal information.</li>
+<li>We do not use it for advertising or track you across apps or websites.</li>
+<li>We do not upload your address book, and we do not read your messages or other apps' content.</li>
+</ul>
+
+<h2>5. Third parties that help us provide the service</h2>
+<table>
+<tr><th>Third party</th><th>What it handles</th></tr>
+<tr><td>Apple</td><td>App Store subscriptions, transaction verification and subscription status notifications, call push notifications (APNs; the push carries the caller's number and a label with the caller-stated company, name, reason for calling and who they asked for), App Attest, Sign in with Apple, Live Caller ID Lookup, iCloud (the app holds an iCloud container entitlement and, when you delete your account, clears the app's zone in your private iCloud database).</td></tr>
+<tr><td>Amazon Web Services (AWS)</td><td>Hosts our servers, data and encrypted backups (Tokyo, Japan region); sends verification text messages where SMS verification is offered.</td></tr>
+<tr><td>Microsoft Azure</td><td>Hosts our servers, data and encrypted backups (East Asia region, Hong Kong), and provides the real-time voice model used for AI answering (East US 2 region, United States); caller audio is streamed to that model during the call. According to Microsoft's published statements, customer data for this kind of service is not used to train foundation models and is not made available to OpenAI; Microsoft may run automated checks on content to detect abuse.</td></tr>
+<tr><td>Global Call Forwarding</td><td>Provides the phone number and telephony line that receive forwarded calls; it processes caller numbers and call signalling.</td></tr>
+<tr><td>Your carrier</td><td>Call forwarding is set up by you on your own number and carried out by your carrier. We cannot and do not change your carrier settings.</td></tr>
+</table>
+<p>These third parties may process information outside Taiwan.</p>
+
+<h2>6. Retention</h2>
+<ul>
+<li>Account data, phone numbers, push tokens, device proofs, call records and callback requests: kept while your account exists. There is currently no fixed automatic deletion period; when you delete your account they are handled as described in section 7.</li>
+<li>Server call event logs (the times of call events and line identifiers, including the name of your device's call-connection account; no caller numbers) and service runtime logs: there is currently no fixed automatic deletion period.</li>
+<li>Server access logs (including IP addresses and request URLs): deleted automatically after about 14 days.</li>
+<li>Sign-in sessions: expire after 30 days by default and stop working when they expire; signing out revokes the session immediately.</li>
+<li>Phone verification records: a verification code is valid for 5 minutes; proof that you hold a number is valid for 30 days (call-in) or 24 hours (SMS or iOS confirmation) and stops working after that. Expired records are removed when you verify again, release the number or delete your account; there is currently no separate scheduled purge.</li>
+<li>Purchase transaction records: kept while your account exists, and may be kept longer where needed for accounting, tax or dispute handling.</li>
+<li>Encrypted backups: used only for disaster recovery. Deleted information may remain in encrypted backups made earlier.</li>
+</ul>
+
+<h2>7. Your rights and deleting your account</h2>
+<p>Under Taiwan's Personal Data Protection Act you may ask to inquire about, review, obtain a copy of, supplement or correct, stop the collection, processing or use of, and delete your personal data.</p>
+<ul>
+<li><strong>Delete your account</strong>: in the app, open "My account" and tap "Request account deletion", or email the address below. Once the request is sent, the account is disabled immediately and cannot be restored. Within 30 days of receiving the request we delete your account, phone numbers, device and push data, call records and callback requests. The exceptions are purchase transaction records, encrypted backups, server call event logs, service runtime logs and access logs kept under section 6, test recordings described in section 3, and a hashed record that your deletion request was handled.</li>
+<li><strong>Cancel your subscription</strong>: subscriptions are managed by Apple. Cancel in iPhone Settings → your name → Subscriptions. Deleting your account does not cancel the subscription automatically.</li>
+<li><strong>Stop using the service</strong>: once you turn off call forwarding on your number, calls no longer reach the service.</li>
+<li><strong>Other requests</strong>: email <a href="mailto:quote@eudaemonia.tech">quote@eudaemonia.tech</a> and mention "EudVoice personal data".</li>
+</ul>
+
+<h2>8. Callers</h2>
+<p>If you call a number that uses EudVoice, your speech and the details you give are handled under this policy and provided to the person you called. Callers may use the contact in section 7 to ask about or delete their information.</p>
+
+<h2>9. Children</h2>
+<p>The service is not directed to children under 13 and we do not knowingly collect their personal information.</p>
+
+<h2>10. Changes</h2>
+<p>If we make material changes, we will update this page and the effective date.</p>
+
+<h2>11. Contact</h2>
+<p>Eudaemonia Technology Ltd. (優達盟資訊科技有限公司)<br>
+Taiwan Unified Business Number: 93583557<br>
+<a href="mailto:quote@eudaemonia.tech">quote@eudaemonia.tech</a></p>
+</main>
+
+<footer>© Eudaemonia Technology Ltd.</footer>
+</body>
+</html>
