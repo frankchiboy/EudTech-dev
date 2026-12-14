@@ -1,0 +1,42 @@
+export const officialPartners = [
+  {
+    brand: 'Cisco',
+    company: 'EUDAEMONIA TECHNOLOGY LTD',
+    directory: 'Cisco Partner Locator',
+    zh: '台北合作夥伴資料',
+    en: 'Taipei partner profile',
+    url: 'https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp#/ODA3Njgw@MTM2NTYwODcw@RU4=',
+  },
+  {
+    brand: 'Comino',
+    company: 'Eudaemonia Tech',
+    directory: 'Comino',
+    zh: '台灣系統整合夥伴。於亞洲區查找 Taiwan。',
+    en: 'Taiwan systems integrator. Look for Taiwan in the Asia section.',
+    url: 'https://www.comino.com/en/company',
+  },
+  {
+    brand: 'HPE',
+    company: 'EUDAEMONIA TECHNOLOGY LTD. - TW',
+    directory: 'HPE Partner Connect',
+    zh: '運算、混合雲與網路業務',
+    en: 'Compute, Hybrid Cloud and Networking Business',
+    url: 'https://partnerconnect.hpe.com/partner/eudaemonia-technology-ltd.-tw124131786',
+  },
+  {
+    brand: 'Microsoft',
+    company: 'Eudaemonia Technology LTD.',
+    directory: 'Microsoft Marketplace',
+    zh: 'Azure、客製化解決方案與系統整合',
+    en: 'Azure, custom solutions and system integration',
+    url: 'https://marketplace.microsoft.com/en-us/partners/adfdb3af-ac00-4bbc-b77e-7ec8f671c7e5/Overview?location=f64c8ac9-51c2-4ed3-a363-825dc2c4a994',
+  },
+  {
+    brand: 'NetApp',
+    company: 'Eudaemonia Technology Ltd.',
+    directory: 'NetApp Partner Connect',
+    zh: '台灣經銷商（Reseller）',
+    en: 'Taiwan reseller',
+    url: 'https://partnerconnect.netapp.com/zh-TW/partner-details?cmatid=250028101',
+  },
+] as const;

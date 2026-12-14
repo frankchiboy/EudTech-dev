@@ -16,7 +16,12 @@ const HomeBrandPartnersSection: React.FC<{ isEnglish: boolean }> = ({ isEnglish 
     <section className="home-partners" aria-labelledby="home-partners-heading">
       <div className="home-container">
         <div className="home-partner-layout">
-          <div><p className="home-eyebrow">{isEnglish ? 'Specialist technology. Local collaboration.' : '專業技術，在地協作'}</p><h2 id="home-partners-heading">{isEnglish ? 'Connected to the people behind the technology.' : '連結原廠，也連結你的需求。'}</h2><p className="home-muted">{isEnglish ? 'Work with EudTech to connect product information, technical discussions and procurement planning.' : '由 EudTech 協助串接產品資訊、技術討論與採購規劃。'}</p></div>
+          <div><p className="home-eyebrow">{isEnglish ? 'Specialist technology. Local collaboration.' : '專業技術，在地協作'}</p><h2 id="home-partners-heading">{isEnglish ? 'Connected to the people behind the technology.' : '連結原廠，也連結你的需求。'}</h2><p className="home-muted">{isEnglish ? 'Work with EudTech to connect product information, technical discussions and procurement planning.' : '由 EudTech 協助串接產品資訊、技術討論與採購規劃。'}</p>
+            <Link to="/about/#official-partner-listings" className="home-secondary-link mt-3 underline underline-offset-4">
+              {isEnglish ? 'View official partner listings' : '查閱官方夥伴資料'}
+              <span aria-hidden="true">→</span>
+            </Link>
+          </div>
           <div className="home-partner-links">
             <a href="https://www.comino.com/en/company" target="_blank" rel="noreferrer"><span className="home-partner-logo home-comino-logo"><img src="/comino-grando-logo.png" width="210" height="60" alt="Comino GRANDO" loading="lazy" decoding="async" /></span><span>{isEnglish ? 'Listed Comino partner' : 'Comino 原廠合作名單'}<ArrowUpRight size={17} aria-hidden="true" /></span></a>
             <a href="https://cyabra.com/become-a-partner/" target="_blank" rel="noreferrer"><span className="home-partner-logo"><img src="/cyabra-logo.svg" width="170" height="60" alt="Cyabra" loading="lazy" decoding="async" /></span><span>{isEnglish ? 'Listed Cyabra partner' : 'Cyabra 原廠合作名單'}<ArrowUpRight size={17} aria-hidden="true" /></span></a>
