@@ -107,6 +107,7 @@ const PUBLIC_DIRECTORY_ALLOWLIST = [
   'brand-provenance',
   'cyabra-images',
   'eudvoice',
+  'taiwan-stock-map',
   'images/configurator/devices',
   'images/configurator/backgrounds',
   'matter-mail',

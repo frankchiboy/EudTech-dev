@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font: 17px/1.75 system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 720px; margin-inline: auto; padding: 36px 24px 64px; }
+h1 { line-height: 1.25; }
+h2 { margin-top: 1.7em; margin-bottom: .2em; font-size: 1.2rem; }
+nav { display: flex; gap: 1.3rem; flex-wrap: wrap; }
+a { color: LinkText; }
